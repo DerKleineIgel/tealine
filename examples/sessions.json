@@ -1,0 +1,166 @@
+[
+  {
+    "session_id": "s001",
+    "timestamp": "2026-06-15T08:12:00",
+    "mood_input": "grounding",
+    "suggested_tea": "igel-blend",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s002",
+    "timestamp": "2026-06-15T09:05:00",
+    "mood_input": "focus",
+    "suggested_tea": "sencha-no-7",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s003",
+    "timestamp": "2026-06-15T10:30:00",
+    "mood_input": "classic",
+    "suggested_tea": "earl-grey",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s004",
+    "timestamp": "2026-06-15T12:15:00",
+    "mood_input": "ponder",
+    "suggested_tea": "oolong-of-thinking",
+    "accepted": true,
+    "time_of_day": "afternoon"
+  },
+  {
+    "session_id": "s005",
+    "timestamp": "2026-06-15T15:45:00",
+    "mood_input": "rest",
+    "suggested_tea": "igel-blend",
+    "accepted": false,
+    "time_of_day": "afternoon",
+    "notes": "Wanted something lighter"
+  },
+  {
+    "session_id": "s006",
+    "timestamp": "2026-06-16T08:30:00",
+    "mood_input": "focus",
+    "suggested_tea": "sencha-no-7",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s007",
+    "timestamp": "2026-06-16T14:00:00",
+    "mood_input": "curious",
+    "suggested_tea": "oolong-of-thinking",
+    "accepted": true,
+    "time_of_day": "afternoon"
+  },
+  {
+    "session_id": "s008",
+    "timestamp": "2026-06-16T16:20:00",
+    "mood_input": "grounding",
+    "suggested_tea": "igel-blend",
+    "accepted": true,
+    "time_of_day": "afternoon"
+  },
+  {
+    "session_id": "s009",
+    "timestamp": "2026-06-16T18:00:00",
+    "mood_input": "rest",
+    "suggested_tea": "chamomile-nights",
+    "accepted": true,
+    "time_of_day": "evening"
+  },
+  {
+    "session_id": "s010",
+    "timestamp": "2026-06-17T09:15:00",
+    "mood_input": "reliable",
+    "suggested_tea": "earl-grey",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s011",
+    "timestamp": "2026-06-17T11:30:00",
+    "mood_input": "grounding",
+    "suggested_tea": "igel-blend",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s012",
+    "timestamp": "2026-06-17T14:45:00",
+    "mood_input": "focus",
+    "suggested_tea": "sencha-no-7",
+    "accepted": false,
+    "time_of_day": "afternoon",
+    "notes": "Wanted oolong instead"
+  },
+  {
+    "session_id": "s013",
+    "timestamp": "2026-06-18T08:00:00",
+    "mood_input": "classic",
+    "suggested_tea": "earl-grey",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s014",
+    "timestamp": "2026-06-18T15:30:00",
+    "mood_input": "ponder",
+    "suggested_tea": "oolong-of-thinking",
+    "accepted": true,
+    "time_of_day": "afternoon"
+  },
+  {
+    "session_id": "s015",
+    "timestamp": "2026-06-18T17:00:00",
+    "mood_input": "stop",
+    "suggested_tea": "chamomile-nights",
+    "accepted": true,
+    "time_of_day": "evening"
+  },
+  {
+    "session_id": "s016",
+    "timestamp": "2026-06-19T09:00:00",
+    "mood_input": "brave",
+    "suggested_tea": "igel-blend",
+    "accepted": false,
+    "time_of_day": "morning",
+    "notes": "Wanted earl grey"
+  },
+  {
+    "session_id": "s017",
+    "timestamp": "2026-06-19T10:30:00",
+    "mood_input": "serious",
+    "suggested_tea": "sencha-no-7",
+    "accepted": true,
+    "time_of_day": "morning"
+  },
+  {
+    "session_id": "s018",
+    "timestamp": "2026-06-19T13:15:00",
+    "mood_input": "unhurried",
+    "suggested_tea": "oolong-of-thinking",
+    "accepted": true,
+    "time_of_day": "afternoon"
+  },
+  {
+    "session_id": "s019",
+    "timestamp": "2026-06-19T16:00:00",
+    "mood_input": "soft",
+    "suggested_tea": "igel-blend",
+    "accepted": false,
+    "time_of_day": "afternoon",
+    "notes": "Wanted chamomile"
+  },
+  {
+    "session_id": "s020",
+    "timestamp": "2026-06-20T08:45:00",
+    "mood_input": "grounding",
+    "suggested_tea": "igel-blend",
+    "accepted": true,
+    "time_of_day": "morning"
+  }
+]

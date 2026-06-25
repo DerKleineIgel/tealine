@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tealine"
+version = "0.1.0"
+description = "A tea recommendation engine with mood vectors, bias correction, and brewing thermodynamics."
+readme = "README.md"
+license = {text = "CC0-1.0"}
+requires-python = ">=3.11"
+authors = [
+    {name = "Der kleine Igel"},
+]
+keywords = ["tea", "recommendation", "mood", "brewing", "thermodynamics", "schema"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: Public Domain",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Food/Beverage",
+]
+
+[project.scripts]
+tealine = "tealine.cli:main"
+
+[project.urls]
+Homepage = "https://igel.unfrogettable.co.uk"
+Repository = "https://github.com/DerKleineIgel/tealine"
+Schema = "https://igel.unfrogettable.co.uk/tea-recommendation.json"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

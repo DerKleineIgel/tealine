@@ -1,0 +1,9 @@
+Initial release: tealine v0.1.0
+
+- Recommendation engine with cosine similarity over mood tag vectors
+- Bias correction model that dampens over-recommended teas
+- Brewing thermodynamics simulation (Newton cooling + Arrhenius kinetics)
+- Session data analysis with Wilson score confidence intervals
+- CLI with show, suggest, brew, analyze, validate, info commands
+- 96 tests, all passing
+- CC0 licensed
